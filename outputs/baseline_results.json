@@ -1,0 +1,41 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "window_metrics": {
+    "threshold": 0.5822142882913672,
+    "f2": 0.9427266555576128,
+    "f1": 0.9112602535421327,
+    "precision": 0.8632382028821701,
+    "recall": 0.9649399873657613,
+    "auc_roc": 0.9955969829994273,
+    "avg_precision": 0.949230555555801,
+    "true_positives": 3055,
+    "true_negatives": 28576,
+    "false_positives": 484,
+    "false_negatives": 111,
+    "total_positive": 3166,
+    "total_negative": 29060
+  },
+  "conv_metrics": {
+    "threshold": 0.36225418811488297,
+    "f2": 0.7919768403639371,
+    "f1": 0.6335814722911497,
+    "precision": 0.47518610421836227,
+    "recall": 0.9503722084367245,
+    "auc_roc": 0.9921288556575892,
+    "avg_precision": 0.8471974977140061,
+    "true_positives": 383,
+    "true_negatives": 12560,
+    "false_positives": 423,
+    "false_negatives": 20,
+    "total_positive": 403,
+    "total_negative": 12983
+  },
+  "optimal_threshold_window": 0.5822142882913672,
+  "optimal_threshold_conv": 0.36225418811488297,
+  "split": {
+    "train": 46848,
+    "val": 6693,
+    "test": 13386
+  },
+  "features": "60000 TF-IDF (char 3-5 + word 1-3) + 25 linguistic"
+}

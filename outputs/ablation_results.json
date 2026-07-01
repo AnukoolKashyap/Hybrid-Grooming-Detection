@@ -1,0 +1,30 @@
+[
+  {
+    "config": "DistilBERT only",
+    "f2": 0.8570159857904085,
+    "recall": 0.9554455445544554,
+    "precision": 0.6069182389937107,
+    "auc_roc": 0.9953618185728601
+  },
+  {
+    "config": "DistilBERT + Behavioral",
+    "f2": 0.8981481481481481,
+    "recall": 0.9603960396039604,
+    "precision": 0.7132352941176471,
+    "auc_roc": 0.9972231162416811
+  },
+  {
+    "config": "DistilBERT + Linguistic",
+    "f2": 0.8955895589558955,
+    "recall": 0.9851485148514851,
+    "precision": 0.6567656765676567,
+    "auc_roc": 0.9962815993508147
+  },
+  {
+    "config": "DistilBERT + Linguistic + Behavioral (Full)",
+    "f2": 0.8571428571428571,
+    "recall": 0.9504950495049505,
+    "precision": 0.6153846153846154,
+    "auc_roc": 0.9949465444156493
+  }
+]
